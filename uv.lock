@@ -304,7 +304,7 @@ wheels = [
 
 [[package]]
 name = "geopandas"
-version = "1.2.0"
+version = "1.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -314,9 +314,9 @@ dependencies = [
     { name = "pyproj" },
     { name = "shapely" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d3/6b/079d42d468f6537b0e8ba04ad411d53fe6b03070801e5b85328b01d28772/geopandas-1.2.0.tar.gz", hash = "sha256:72425b0dec1b77122b1e00f72c2b3b91f320cf0331ae236d37e26865e8808628", size = 337713, upload-time = "2026-09-28T15:53:57.721Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a0/ba/2fad2bea7817f40ba023b23de9792194c67b3da92a148fe6916d63538780/geopandas-1.2.1.tar.gz", hash = "sha256:777f8925eae4c6203e9757ad8bdc45c3aba54a8ca1fcb61e9a977a55547bd38c", size = 342748, upload-time = "2026-12-02T11:07:26.279Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c7/26/10e1061c79b388621b7bae46fcd4942a8c62f960018adf4c38719e9e91ac/geopandas-1.2.0-py3-none-any.whl", hash = "sha256:948fd57df4f713697d5cce149333c0e4714965320c9f5ffa411666c577962eba", size = 368068, upload-time = "2026-09-28T15:53:55.62Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/2f/e1d2cf64e4583b7167603503ce067624e08e8d338e81ac773b584f48ab8c/geopandas-1.2.1-py3-none-any.whl", hash = "sha256:5a9504f96b645394b16c6c993349fc398eda8357f2b411af8bb09ee1e9d1c9f0", size = 368890, upload-time = "2026-12-02T11:07:24.596Z" },
 ]
 
 [[package]]
@@ -882,7 +882,7 @@ wheels = [
 
 [[package]]
 name = "pylint"
-version = "4.1.4"
+version = "4.1.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "astroid" },
@@ -893,9 +893,9 @@ dependencies = [
     { name = "platformdirs" },
     { name = "tomlkit" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8f/d7/bfea980ba1ea5666c7f774627f3a7159b98a21426a081dd2f05db8eb93b3/pylint-4.1.4.tar.gz", hash = "sha256:4c9176dc6c9f1b98b742195f01899b290369d5a27b4b41d1014c17f2f96b26f1", size = 1768302, upload-time = "2026-11-14T21:41:51.625Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/68/c205f6074acbaac2390c4bcba30ae2604fb5434e834508225f4ce2503393/pylint-4.1.5.tar.gz", hash = "sha256:e6f1b42eefe7ac926ea0eb50f9528466610e6d77144a3e32357b992aa1adc6d5", size = 1768918, upload-time = "2026-11-29T20:05:52.406Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b4/89/5235509abac00f5c470d5d8edae908bcec79d1c09803485ce57c25ccbed1/pylint-4.1.4-py3-none-any.whl", hash = "sha256:b39fcc762ec4a7fe385d01b8e170fd996847297cdc0e3850bdda1435c74cfd95", size = 591735, upload-time = "2026-11-14T21:41:49.56Z" },
+    { url = "https://files.pythonhosted.org/packages/ae/5b/32c466a833fe2b79081dc10c4cd311680dfc2de63c311214756b00beb5d8/pylint-4.1.5-py3-none-any.whl", hash = "sha256:37de19e5e6c853c832ca6e7a619cecf4ba595fd4e27a4bbc576e8f29a09dcd8d", size = 591827, upload-time = "2026-11-29T20:05:50.481Z" },
 ]
 
 [[package]]
